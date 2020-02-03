@@ -136,7 +136,7 @@ Applications :
 4. Solar tracking system : Servo motors adjust the angle of solar panels throughout the day and hence each panel continues to face the sun which results in harnessing maximum energy from sunup to sundown .
 
 ## Mechanisms.
-1.  Rack and pinion
+## 1.Rack and pinion
 
 A rack and pinion is a type of linear actuator that comprises a circular gear (the pinion) engaging a linear gear (the rack), which operate to translate rotational motion into linear motion. Driving the pinion into rotation causes the rack to be driven linearly. Driving the rack linearly will cause the pinion to be driven into a rotation.
 
@@ -154,16 +154,18 @@ The rack carries the full load of the actuator directly and so the driving pinio
 
 ![Lock gate controls on a canal](https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Lock_gate_cogs%2C_Montgomery_Canal_-_geograph.org.uk_-_1806427.jpg/170px-Lock_gate_cogs%2C_Montgomery_Canal_-_geograph.org.uk_-_1806427.jpg)
 
-Steering
+## 1.1 Steering
 A rack and pinion is commonly found in the steering mechanism of cars or other wheeled, steered vehicles. Rack and pinion provides less mechanical advantage than other mechanisms such as recirculating ball, but less backlash and greater feedback, or steering "feel". The mechanism may be power-assisted, usually by hydraulic or electrical means.
 
 The use of a variable rack (still using a normal pinion) was invented by Arthur Ernest Bishop[2] in the 1970s, so as to improve vehicle response and steering "feel," especially at high speeds. He also created a low cost press forging process to manufacture the racks, eliminating the need to machine the gear teeth.
 ![Rack steering in an automobile](https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Steer_system.jpg/220px-Steer_system.jpg)
 
-Rack railways
+## 1.2 Rack railways
+
 Rack railways are mountain railways that use a rack built into the center of the track and a pinion on their locomotives. This allows them to work on steep gradients, up to 45 degrees, as opposed to conventional railways which rely on friction alone for locomotion. Additionally, the rack and pinion addition provides these trains with controlled brakes, and reduces the effects of snow or ice on the rails.
 ![Rack railway axle](https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Budape%C5%A1%C5%A5%2C_V%C3%A1rosmajor%2C_pomn%C3%ADk_zuba%C4%8Dky.jpg/220px-Budape%C5%A1%C5%A5%2C_V%C3%A1rosmajor%2C_pomn%C3%ADk_zuba%C4%8Dky.jpg)
 
-Actuators
+## 1..3 Actuators
+
 A rack and pinion with two racks and one pinion is used in actuators. An example is pneumatic rack and pinion actuators that can be used to control valves in pipeline transport. The actuators in the picture on the right are used to control the valves of large water pipeline. In the top actuator, a gray control signal line can be seen connecting to a solenoid valve (the small black box attached to the back of the top actuator), which is used as the pilot for the actuator. The solenoid valve controls the air pressure coming from the input air line (the small green tube). The output air from the solenoid valve is fed to the chamber in the middle of the actuator, increasing the pressure. The pressure in the actuator's chamber pushes the pistons away. While the pistons are moving apart from each other, the attached racks are also moved along the pistons in the opposite directions of the two racks. The two racks are meshed to a pinion at the direct opposite teeth of the pinion. When the two racks move, the pinion is turned, causing the attached main valve of the water pipe to turn.[3][4]
 ![Pneumatic rack and pinion actuators](https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Pneumatic_Rack_and_Pinion_Actuators.JPG/170px-Pneumatic_Rack_and_Pinion_Actuators.JPG)
