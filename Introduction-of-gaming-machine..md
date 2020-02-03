@@ -169,3 +169,22 @@ Rack railways are mountain railways that use a rack built into the center of the
 
 A rack and pinion with two racks and one pinion is used in actuators. An example is pneumatic rack and pinion actuators that can be used to control valves in pipeline transport. The actuators in the picture on the right are used to control the valves of large water pipeline. In the top actuator, a gray control signal line can be seen connecting to a solenoid valve (the small black box attached to the back of the top actuator), which is used as the pilot for the actuator. The solenoid valve controls the air pressure coming from the input air line (the small green tube). The output air from the solenoid valve is fed to the chamber in the middle of the actuator, increasing the pressure. The pressure in the actuator's chamber pushes the pistons away. While the pistons are moving apart from each other, the attached racks are also moved along the pistons in the opposite directions of the two racks. The two racks are meshed to a pinion at the direct opposite teeth of the pinion. When the two racks move, the pinion is turned, causing the attached main valve of the water pipe to turn.[3][4]
 ![Pneumatic rack and pinion actuators](https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Pneumatic_Rack_and_Pinion_Actuators.JPG/170px-Pneumatic_Rack_and_Pinion_Actuators.JPG)
+
+## 2.Slider crank 
+
+A slider-crank linkage is a four-link mechanism with three revolute joints and one prismatic, or sliding, joint.[1] The rotation of the crank drives the linear movement the slider, or the expansion of gases against a sliding piston in a cylinder can drive the rotation of the crank.
+
+There are two types of slider-cranks: in-line and offset.
+
+## 2.1 In-line:
+ An in-line slider-crank has its slider positioned so the line of travel of the hinged joint of the slider passes through the base joint of the crank. This creates a symmetric slider movement back and forth as the crank rotates.
+ 
+
+## 2.2 Offset: 
+If the line of travel of the hinged joint of the slider does not pass through the base pivot of the crank, the slider movement is not symmetric. It moves faster in one direction than the other. This is called a quick-return mechanism.
+
+
+![Slider crank mechanisms of a steam engine with a crosshead linking the piston and the crank.](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Steam_engine_in_action.gif/220px-Steam_engine_in_action.gif)
+
+
+![Crank slider mechanisms with 0 and 1.25 eccentricity.](https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Crank_Sliders.gif/220px-Crank_Sliders.gif)
