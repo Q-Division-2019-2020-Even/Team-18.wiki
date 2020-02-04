@@ -310,3 +310,12 @@ If the line of travel of the hinged joint of the slider does not pass through th
 |3.|Rack amd pinion|Rack and pinion gears are used to convert rotation into linear motion. A perfect example of this is the steering system on many cars. The steering wheel rotates a gear which engages the rack. As the gear turns, it slides the rack either to the right or left, depending on which way you turn the wheel.|https://en.m.wikipedia.org/wiki/Rack_and_pinion|
 |4.|Slider crank|A slider-crank linkage is a four-link mechanism with three revolute joints and one prismatic, or sliding, joint. The rotation of the crank drives the linear movement the slider, or the expansion of gases against a sliding piston in a cylinder can drive the rotation of the crank.|https://en.m.wikipedia.org/wiki/Slider-crank_linkage|
 
+
+# REFERENCES
+1. https://www.amazon.com/Bundaloo-Duck-Shooting-Game-Carnival/dp/B07V1WQ7DK
+2. https://www.elprocus.com/laser-sensor-working-and-its-applications/
+3. https://www.instructables.com/id/Arduino-Shooting-Game-Arcade/
+4. https://duino4projects.com/laser-shooting-game/
+5. https://youtu.be/6VY1zWZcvO0
+6. https://youtu.be/uApqFVNwjYE
+7. https://youtu.be/ZO8QEG4x0wY
