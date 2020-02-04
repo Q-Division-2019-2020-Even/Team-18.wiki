@@ -304,7 +304,7 @@ If the line of travel of the hinged joint of the slider does not pass through th
 # Information collected by various sources.
 |SI.NO|Components or parts used|Mechanism or working principle identified|Links|
 |-|-|-|-|
-|1.|Servo motor|A servo motor is a rotary actuator or a motor that allows for a precise control in terms of the angular position, acceleration, and velocity.|
+|1.|Servo motor|A servo motor is a rotary actuator or a motor that allows for a precise control in terms of the angular position, acceleration, and velocity.|https://engineering.eckovation.com/servo-motor-types-working-principle-explained/|
 ![ servo motor.](https://d3b8hk1o42ev08.cloudfront.net/wp-content/uploads/2018/10/u4.png)|
 |2.|DC motor| The DC motor is the device which converts the direct current into the mechanical work. It works on the principle of Lorentz Law, which states that “the current carrying conductor placed in a magnetic and electric field experience a force”. And that force is called the Lorentz force|https://en.m.wikipedia.org/wiki/DC_motor|
 |3.|Rack amd pinion|Rack and pinion gears are used to convert rotation into linear motion. A perfect example of this is the steering system on many cars. The steering wheel rotates a gear which engages the rack. As the gear turns, it slides the rack either to the right or left, depending on which way you turn the wheel.|https://en.m.wikipedia.org/wiki/Rack_and_pinion|
