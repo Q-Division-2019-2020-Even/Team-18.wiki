@@ -17,8 +17,9 @@
    | |                                |*Displaying the points|
    | |                                |*Proper base|
    |6|How much machine can cost?|Try to make it within Rs.4000|Constraint|
-
-
+   |7|How many chances are taken by the player.|3|constraint|
+   |8|How many minutes required to complete game?|5 minutes|constraint|
+   |9|
 ## 1.2 Identifying client's objectives
 ### *Machine should be semi automatic.
     *It should be portable and user friendly.
