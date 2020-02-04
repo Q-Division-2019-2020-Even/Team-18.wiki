@@ -19,6 +19,8 @@ FOUR DESIGNS OF GAMING MACHINE.
   ![](https://github.com/Q-Division-2019-2020-Even/Team-18/blob/master/exploration%201.jpg)
 ## Design 3
   ![](https://github.com/Q-Division-2019-2020-Even/Team-18/blob/master/exploration%202.jpg)
+## Design 4
+  ![](https://github.com/Q-Division-2019-2020-Even/Team-18/blob/master/exploration%203.jpg)
 
 
 blob:https://web.whatsapp.com/1f04c7b5-6f66-4c1a-a84f-fe76384f0a2c
