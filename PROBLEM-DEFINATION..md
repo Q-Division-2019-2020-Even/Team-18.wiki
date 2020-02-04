@@ -19,30 +19,47 @@
    |6|How much machine can cost?|Try to make it within Rs.4000|Constraint|
    |7|How many chances are taken by the player.|3|constraint|
    |8|How many minutes required to complete game?|5 minutes|constraint|
-   |9|
-## 1.2 Identifying client's objectives
-### *Machine should be semi automatic.
-    *It should be portable and user friendly.
-    *It should so exciting and entertaining.
+   |9|Should it have any sound system|yes|Function|
+   |10|Is machine displaying the marks?|yes|Function|
 
+## 1.2 Identifying client's objectives
+## 
+|SI.NO|Objectives|
+|-|-|
+|1|*Machine should be semi automatic.|
+|2|*It should be portable and user friendly.|
+|3|*It should so exciting and entertaining.|
+
+## Problem  definition version 1.1
+Design a semi-autometic gaming machine which is able to do accurate gaming process,it should be portable and user friendly,and it should be exiciting and entertaining.
+
+## 1.4 constraints.
+## 
+|SI.NO|Constraints|
+|-|-|
+|1|*Cost of machine should be within Rs.4000|
+|2|*Machine should have minimum weight.|
+|3|*Machine should work about 2 hours continuously.|
+|4|*Chances taken by the player|
+|5|*Time required to complete the game|
+
+## Problem definition version 1.2
+Design a semi-autometic gaming machine which is able to do accurate gaming process,it should be portable and user friendly,and it should be exiciting and entertaining.Machine should be within Rs.4000,it should have minimum weight,it should work for 2 hours continiously and players have limited chances to complete the game in provided time.
 
 
 ## 1.3 Functions.
-### 
-    *power(on/off).
-    *Releasing of laser light.
-    *Working of button in the gun.
-    *Taking the force from the user to release the light.
-    *Availability of gun to charge.
-    *Proper provision for holding and movement of the ducks.
-    *Sensing of the laser light.
-    *Proper base.
-    *Displaying the total points.
+## 
+|SI.NO|Functions|
+|-|-|
+|1|*power(on/off).|
+|2|*Releasing of laser light.|
+|3|*Working of button in the gun.|
+|4|*Taking the force from the user to release the light.|
+|5|*Availability of gun to charge.|
+|6|*Proper provision for holding and movement of the ducks.|
+|7|*Sensing of the laser light.|
+|8|*Proper base.|
+|9|*Displaying the total points.|
 
+## 
 
-
-## 1.4 constraints.
-### 
-    *Cost of machine should be within Rs.4000
-    *Machine should have minimum weight.
-    ### *Machine should work about 2hours continuously.
