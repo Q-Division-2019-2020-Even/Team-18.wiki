@@ -3,7 +3,7 @@
 |-|-|-|-|-|
 |Duck movement|Dc motor   ![motor](https://images-na.ssl-images-amazon.com/images/I/811PkOsTM1L._SX342_.jpg)   |Rack and pinnion  ![rack and pinion](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD0L5TxmMQV0HHWnRjlnLfS66naKBhcmX_e25y0UgR9lmivaj0&s) |Servo motor  ![motor](https://www.watelectrical.com/wp-content/uploads/Servo-Motor-Working-300x262.jpg)|Slider crank  ![slider crank](https://cdn.britannica.com/90/4190-004-4DAAB8E9/mechanism.jpg)|
 |Provision for holding ducks|Square|Cuboid|Circular|V shape|
-|Taking shot from user|IR sensor|LED|||
+|Taking shot from user|IR sensor|LED  ![led](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/RGB_LED.jpg/220px-RGB_LED.jpg)|
 |Indication for start of game|LED|Sound system|Displaying in screen or visual display|
 |Indicatipn of shotted duck|Through the stopping the movement of hitted duck|Red light emmission from hitted duck|Through quack sound from hitted duck|
 |Displaying points|LED|Visual display  ![display](https://kalaakaar.in/wp-content/uploads/2018/10/3D-Printer-LCD-Display-2004.jpg)|
