@@ -12,11 +12,11 @@ Indication for Completion of game|LED sensor display|LED indicator|Through off  
 
 FOUR DESIGNS OF GAMING MACHINE.
 ## Design 1
-blob:https://web.whatsapp.com/d71d049c-76b4-468c-8c3d-28cb058601f8
+
 ## Design 2
-  blob:https://web.whatsapp.com/65664ee5-f6b2-4b54-9b55-0b9bee887ed7
+ 
 ## Design 3
-  blob:https://web.whatsapp.com/0ddf0fef-42dc-49c9-b2ee-0447721422be
+
 
 
 
