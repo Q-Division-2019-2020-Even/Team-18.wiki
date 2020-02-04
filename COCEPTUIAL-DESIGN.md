@@ -12,8 +12,8 @@ Indication for Completion of game|LED sensor display|LED indicator|Through off  
 
 FOUR DESIGNS OF GAMING MACHINE.
 ## Design 1
-
-## Design 2
+  Rack and pinion 
+  ![](https://github.com/Q-Division-2019-2020-Even/Team-18/blob/master/cfa913a0-5eb5-44bb-b864-b43f1412d6b9.jpg)
  
 ## Design 3
 
