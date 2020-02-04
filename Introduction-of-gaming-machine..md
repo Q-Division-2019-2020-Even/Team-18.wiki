@@ -1,4 +1,4 @@
-# GAMING MACHINE.### 
+# GAMING MACHINE.
 A gaming machine is defined by the Gambling Act 2005 as a machine that is designed or adapted for use by individuals to gamble (whether or not it can also be used for other purposes). 
 
 Gaming machines fall into categories depending on the maximum stake and prize available. 
@@ -25,7 +25,105 @@ An electronic game is a game that employs electronics to create an interactive s
 
 The earliest form of dedicated console, handheld electronic games are characterized by their size and portability. Used to play interactive games, handheld electronic games are often miniaturized versions of video games. The controls, display and speakers are all part of a single unit, and rather than a general-purpose screen made up of a grid of small pixels, they usually have custom displays designed to play one game. This simplicity means they can be made as small as a digital watch, which they sometimes are. The visual output of these games can range from a few small light bulbs or LED lights to calculator-like alphanumerical screens; later these were mostly displaced by liquid crystal and Vacuum fluorescent display screens with detailed images and in the case of VFD games, color. Handhelds were at their most popular from the late 1970s into the early 1990s. They are both the precursors to and inexpensive alternatives to the handheld game console.
 
+# Game 1.Laser Shooting Game
+This laser game is a simple project that utilizes an Arduino mini. All target boards have an Arduino, sensors, and servo control ports. Shooting the target center triggers the servo and the board falls flat.
+![laser game ](https://duino4projects.com/wp-content/uploads/2014/01/Laser-Shooting-Game.jpg)
 
+Step 1:What you need
+Major Components in Project
+Bill of material:
+1. Shooting Target board PCB (attached gerber file)
+2. Servo
+3. Photo diode x 3
+4. IR transmitter x 1
+5. IR receiver x 1
+6. 9014 NPN transistors x 3\
+7. Pins and socket
+8. Arduino Mini x 2
+9. SMD components (Caps, resistors)
+10. CD
+11. Target board graphic (CD size)
+12. Toy laser gun 
+
+Step 2: Soldering
+
+Step 3: Prepare the target board
+Cut out the and stick it on the CD by glue
+The diameter of the CD is 120 mm and the inner diameter is 15 mm.
+
+Step 4: Glue the PCB on servo arm
+Use the hot glue gun to glue the assembled PCB on the servo arm.
+Please reserved some space between the servo and the PCB. As the servo chassis may collide with the PCB during servo arm moment.
+
+Step 5: Stick the target board on the PCB
+
+
+
+
+# Game 2.
+Arduino Shooting Game Arcade
+Electronics
+
+LED
+Super Bright Red LED * 150 nos
+RGB LED * 12 (Common Cathode)
+IC & Transistors
+MAX 7219 ic * 2
+2N2222 npn transistors * 6
+Resistors
+220 Ohm * 100
+1M Ohm * 6
+10K Ohm * 2
+Capacitors
+10uF (electrolytic) * 2
+100nF (Disc) * 2
+Other
+PCB large size * 3
+IC Socket 24 pin * 2
+2 pin female header * 6
+Headers - As per requirement
+More connectors as per requirement.
+Hardware
+
+Laser Pointer
+Toy Gun (Or simply laser gun)
+Glass Bowls * 6
+Tools
+
+Soldering iron metal & flux
+Hacksaw blade or any cutting tool
+Step 2: Here Is the Sensor !!!
+In my test, results were as follow for Red LED -
+
+1. Dark / minimum light = 0.00 to 0.03 Volts
+
+2. Bright light = 0.15 to 0.5 Volts
+
+But the magic is here - when exposed to laser
+
+3. Laser Light = 1.5 Volts max & 0.5 to 1.2 Volt regular
+
+(green and yellow led also works fine)
+
+And main thing - Use super bright LEDs.
+
+Step 3: Block Diagram. How It Works !!!
+![Block diagram](https://cdn.instructables.com/FUN/H1KY/ILJWRSWX/FUNH1KYILJWRSWX.LARGE.jpg?auto=webp&width=1024&height=1024&fit=bounds)
+Here is the overall block diagram of this project.
+
+Sensor modules - Sensor modules are connected to arduino's analog pins. We have 6 analog i/p pins so I made 6 modules. And Because there are 6 modules so connected 6 modules to 6 digital output pins. Laser triggers the LED module and send signal to arduino. LEDs glow by arduino's digital o/p pins via transistor module. Let's see it in next step. That's all about sensor modules.
+
+RGB circuit - Second part is of indication, decoration purpose that I used rgb led's. I think you may know about MAX 7219 ic, if not then it is used for led matrix, multiple 7 segment displays as driver & uses only 3 arduino pins. I used this ic because - 1) Limited no. of arduino o/p pins 2) Code & connections are simple 3) easy to use . This ic is the most costly component in whole project.
+
+Matrix - Third and last part is display module (Matrix). I made one 8 X 8 led matrix (As we are already using much LED's then why to buy separate led matrix display.) So made one matrix of 64 LED's. It also uses one more max 7219 IC as driver. It takes signal from previous 7219 IC. So this saves arduino pins
+
+Step 4: LED (Sensor) Input As Well As Output
+Step 4: LED (Sensor) Input As Well As Output
+Step 5: Let's Make Sensor Panels
+
+Step 6: Preparing PCB
+Step 7: Check LED, Beware of Pins 
+Step 8: Soldering LEDs (Cathode)
 
 [Duck hunt gearing and movement testing.](https://youtu.be/uApqFVNwjYE)
 [Slider crank mechanism.](https://youtu.be/ZO8QEG4x0wY)
@@ -188,3 +286,6 @@ If the line of travel of the hinged joint of the slider does not pass through th
 
 
 ![Crank slider mechanisms with 0 and 1.25 eccentricity.](https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Crank_Sliders.gif/220px-Crank_Sliders.gif)
+
+
+
