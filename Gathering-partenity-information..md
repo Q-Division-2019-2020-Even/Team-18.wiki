@@ -125,6 +125,17 @@ Step 6: Preparing PCB
 Step 7: Check LED, Beware of Pins 
 Step 8: Soldering LEDs (Cathode)
 
+ Step 9: Soldering LEDs (Anode)
+ Step 10: Testing Modules
+ Step 11: Final Touch to Sensor Panels
+ Step 12: Let's Make Transistor Panel
+ [Shooting game arcade](https://youtu.be/_x7dHAG2sOA)
+
+
+
+
+
+
 [Duck hunt gearing and movement testing.](https://youtu.be/uApqFVNwjYE)
 [Slider crank mechanism.](https://youtu.be/ZO8QEG4x0wY)
 [Rack and pinnion method.](https://youtu.be/tURgE38tdRs)
@@ -288,4 +299,14 @@ If the line of travel of the hinged joint of the slider does not pass through th
 ![Crank slider mechanisms with 0 and 1.25 eccentricity.](https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Crank_Sliders.gif/220px-Crank_Sliders.gif)
 
 
+
+
+# Information collected by various sources.
+|SI.NO|Components or parts used|Mechanism or working principle identified|Links|
+|-|-|-|-|
+|1.|Servo motor|A servo motor is a rotary actuator or a motor that allows for a precise control in terms of the angular position, acceleration, and velocity.|
+![ servo motor.](https://d3b8hk1o42ev08.cloudfront.net/wp-content/uploads/2018/10/u4.png)|
+|2.|DC motor| The DC motor is the device which converts the direct current into the mechanical work. It works on the principle of Lorentz Law, which states that “the current carrying conductor placed in a magnetic and electric field experience a force”. And that force is called the Lorentz force|https://en.m.wikipedia.org/wiki/DC_motor|
+|3.|Rack amd pinion|Rack and pinion gears are used to convert rotation into linear motion. A perfect example of this is the steering system on many cars. The steering wheel rotates a gear which engages the rack. As the gear turns, it slides the rack either to the right or left, depending on which way you turn the wheel.|https://en.m.wikipedia.org/wiki/Rack_and_pinion|
+|4.|Slider crank|A slider-crank linkage is a four-link mechanism with three revolute joints and one prismatic, or sliding, joint. The rotation of the crank drives the linear movement the slider, or the expansion of gases against a sliding piston in a cylinder can drive the rotation of the crank.|https://en.m.wikipedia.org/wiki/Slider-crank_linkage|
 
