@@ -31,3 +31,29 @@
 |-Score|0|0|0|16|0|
 Total||29|0|-11|17|
 
+### The best concept selected is design 1.
+
+## JUSTIFICATIONS.
+
+|Design idea no|Objective|Score given|Justification|
+|-|-|-|-|
+|1|Safety|8|
+||Ease of use|4|
+||Portability|5|
+||Use of standard|4|
+||Cost|4|
+|2|Safety|8|Datum|
+||Ease of use|4|Datum|
+||Portability|5|Datum|
+||Use of standard|4|Datum|
+||Cost|4|Datum|
+|3|Safety|8|
+||Ease of use|4|
+||Portability|5|
+||Use of standard|4|
+||Cost|4|
+|4|Safety|8|
+||Ease of use|4|
+||Portability|5|
+||Use of standard|4|
+||Cost|4|
