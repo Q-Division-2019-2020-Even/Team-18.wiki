@@ -15,7 +15,7 @@
 |Sensing shot from user|IR sensors  ![sensors](https://5.imimg.com/data5/PH/XF/MY-45321773/ir-sensor-module-for-arduino-2f-rasberry-pi-500x500.jpg)|Inductive sensor  ![sensors](https://5.imimg.com/data5/XL/WV/MY-5172245/inductive-sensor-500x500.jpg)|Photo diode  ![diode](https://www.aam.com.pk/wp-content/uploads/2017/10/Ir-receiver-photo-diode.jpg)|
 Indication for Completion of game|LED sensor display|LED indicator|Through off  of the light|Sound system|
 
-FOUR DESIGNS OF GAMING MACHINE.
+# FOUR DESIGNS OF GAMING MACHINE.
 ## Design 1
   Rack and pinion 
     ![](https://github.com/Q-Division-2019-2020-Even/Team-18/blob/master/cfa913a0-5eb5-44bb-b864-b43f1412d6b9.jpg)
