@@ -29,6 +29,7 @@
 |1|*Machine should be semi automatic.|
 |2|*It should be portable and user friendly.|
 |3|*It should so exciting and entertaining.|
+|4|*Machine should be good looking.|
 
 ## Problem  definition version 1.1
 Design a semi-autometic gaming machine which is able to do accurate gaming process,it should be portable and user friendly,and it should be exiciting and entertaining.
