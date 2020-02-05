@@ -1,5 +1,4 @@
-# 
- Identified and Prioritised objectives 
+# Identified and Prioritised objectives 
 ## 
  |SI.NO|Objectives|
  |-|-|
