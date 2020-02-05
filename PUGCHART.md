@@ -1,9 +1,25 @@
-# Identified and Prioritised objectives 
- 1.Safety
- 2.Ease of use
- 3.Portability
- 4.Use of standard parts
- 5.Cost
+# 
+ Identified and Prioritised objectives 
+## 
+ |SI.NO|Objectives|
+ |-|-|
+ |1|Safety|
+ |2|Ease of use|
+ |3|Portability|
+ |4|Use of standard parts|
+ |5|Cost|
+
+## Assign weightage for the stated objectives.
+|Objectives|Weightage|
+|-|-|
+|Safety|8|
+|Ease of use|4|
+|Portability|5|
+|Use of standard parts|4|
+|Cost|4|
+
+
+
 
 |Objectives|weightage|Design idea 1 |Design idea 2 |Design idea 3 |Design idea 4 |
 |-|-|-|-|-|-|
