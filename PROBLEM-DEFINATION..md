@@ -55,12 +55,11 @@ Design a semi-autometic gaming machine which is able to do accurate gaming proce
 |1|*power(on/off).|
 |2|*Releasing of laser light.|
 |3|*Working of button in the gun.|
-|4|*Taking the force from the user to release the light.|
-|5|*Availability of gun to charge.|
-|6|*Proper provision for holding and movement of the ducks.|
-|7|*Sensing of the laser light.|
-|8|*Proper base.|
-|9|*Displaying the total points.|
+|4|*Taking the force from the user to release the light.||
+|5*Proper provision for holding and movement of the ducks.|
+|6|*Sensing of the laser light.|
+|7|*Proper base.|
+|8|*Displaying the total points.|
 
 ## Problem definition version 1.3
 Design a semi-autometic gaming machine which is able to do accurate gaming process,it should be portable and user friendly,and it should be exiciting and entertaining.Machine should be within Rs.4000,it should have minimum weight,it should work for 2 hours continiously and players have limited chances to complete the game in provided time.
