@@ -56,7 +56,7 @@ Design a semi-autometic gaming machine which is able to do accurate gaming proce
 |2|*Releasing of laser light.|
 |3|*Working of button in the gun.|
 |4|*Taking the force from the user to release the light.||
-|5*Proper provision for holding and movement of the ducks.|
+|5|*Proper provision for holding and movement of the ducks.|
 |6|*Sensing of the laser light.|
 |7|*Proper base.|
 |8|*Displaying the total points.|
