@@ -1,5 +1,7 @@
 # Functional tree.
- ![](https://github.com/Q-Division-2019-2020-Even/Team-18/blob/master/afcc7e66-0411-49af-9420-bc9c7b2181f3.jpg)
+ ![](https://github.com/Q-Division-2019-2020-Even/Team-18/blob/master/987456.jpg)
+
+
 
 
 # Morphological chart
