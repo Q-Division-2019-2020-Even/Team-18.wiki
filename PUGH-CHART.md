@@ -40,18 +40,18 @@ Total||35|0|-5|17|
 
 |Design idea no|Objective|Score given|Justification|
 |-|-|-|-|
-|1|Safety|8|There is no chance of breaking |
-||Semi-automatic|8|It is more user friendly|
-||Portability|5|It as less weight| 
-||Use of standard parts|4|Contains more efficient parts|
-||Cost|4|Cost is less as compared to datum|
-||Entertainment|6|As it is more exciting game|
-|2|Safety|0|Datum|
-||Semi-automatic|0|Datum|
-||Portability|0|Datum|
-||Use of standard parts|0|Datum|
-||Cost|0|Datum|
-||Entertainment|0|-|
+|1|Safety|8|Datum |
+||Semi-automatic|8|Datum|
+||Portability|5|Datum| 
+||Use of standard parts|4|Datum|
+||Cost|4|Datum|
+||Entertainment|6|Datum|
+|2|Safety|0|There is no chance of breaking|
+||Semi-automatic|0|It is more user friendly|
+||Portability|0|It as less weight|
+||Use of standard parts|0|Contains more efficient parts|
+||Cost|0|Cost is less as compared to datum|
+||Entertainment|0|As it is more exciting game|
 |3|Safety|-8|Due to weight of system working would be slow|
 ||Semi-automatic|-4|It is less efficient|
 ||Portability|5|Weight is considerable|
