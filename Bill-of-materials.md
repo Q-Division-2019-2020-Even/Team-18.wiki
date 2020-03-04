@@ -13,7 +13,7 @@
 |9|Slider supporter|Acrylic sheet|length=11.417inc,breadth=1.575inc,thickness=.787inc|5|Laser cutting|
 |10|Slider|Acrylic sheet|length=11.811ic,breadth=.748inc,thickness=.787inc|5|Laser cutting|
 |11|Body|Foam sheet|length=25.197inc,breadth=23.622inc|1|Laser cutting|
-
+|12|BOLT|STELL|radius=.197inc,length=1.237inc|42|_|
 
 
 
