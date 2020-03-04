@@ -13,3 +13,10 @@
 |9|Slider supporter|Acrylic sheet|length=11.417inc,breadth=1.575inc,thickness=.787inc|5|Laser cutting|
 |10|Slider|Acrylic sheet|length=11.811ic,breadth=.748inc,thickness=.787inc|5|Laser cutting|
 |11|Body|Foam sheet|length=25.197inc,breadth=23.622inc|1|Laser cutting|
+
+
+
+
+
+# Flow chart
+![FLOW CHART](https://github.com/Q-Division-2019-2020-Even/Team-18/blob/master/Screenshot%20(26).png)
