@@ -23,6 +23,7 @@
 ## Torque is 6.3504 kg.cm,so we need 15rpm or 30rpm dc motor.
 
 
-|-|-|-|-|-|-|-|
+
 |Sl.no|Motor type|no.of motors|Torque in kg.cm|rpm|Current consumption|Voltage required|
+|-|-|-|-|-|-|-|
 |1|Dc motor|5|6.3504|15rpm or 30rpm|300mA|12v|
