@@ -5,11 +5,11 @@
 
 
 # 2.Flow chart
-![FLOW CHART](https://github.com/Q-Division-2019-2020-Even/Team-18/blob/master/Screenshot%20(26).png)
+(![FLOW CHART](https://github.com/Q-Division-2019-2020-Even/Team-18/blob/master/Screenshot%20(26).png))
 
 
 # 3.Circuit diagram.
-
+![](https://github.com/Q-Division-2019-2020-Even/Team-18/blob/master/IMG-20200417-WA0027.jpg)
 
 # Bill of materials
 
