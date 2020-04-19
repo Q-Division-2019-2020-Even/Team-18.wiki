@@ -17,12 +17,12 @@
 
 |Motional Unit|Sensing Unit|
 |-|-|
-|Material interaction ||
+|Material interaction |from sheet of 25cm|
 |Data interaction|--|
 |Spatial interaction|degrees of freedom=1,i.e The up and down movement of duck|
 
 |Sensing Unit|Motional Unit|
 |-|-|
-|Material interaction ||
+|Material interaction |to sheet of 25cm|
 |Data interaction|--|
 |Spatial interaction|degrees of freedom=1,here sensor just moves with duck|
