@@ -3,6 +3,14 @@
 
 2.Sensing Unit
 
-3.Interphase Unit
+|Motional Unit|Sensing Unit|
+|-|-|
+|Material interaction |yes|
+|Data interaction|--|
+|Spatial interaction|yes|
 
-
+|Sensing Unit|Motional Unit|
+|-|-|
+|Material interaction |yes|
+|Data interaction|--|
+|Spatial interaction|yes|
