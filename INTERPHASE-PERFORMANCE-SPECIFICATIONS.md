@@ -14,3 +14,15 @@
 |Material interaction |yes|
 |Data interaction|--|
 |Spatial interaction|yes|
+
+|Motional Unit|Sensing Unit|
+|-|-|
+|Material interaction ||
+|Data interaction|--|
+|Spatial interaction|degrees of freedom=1,i.e The up and down movement of duck|
+
+|Sensing Unit|Motional Unit|
+|-|-|
+|Material interaction ||
+|Data interaction|--|
+|Spatial interaction|degrees of freedom=1,here sensor just moves with duck|
