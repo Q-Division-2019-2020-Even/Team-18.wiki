@@ -1,9 +1,6 @@
 ## 1.Subsystems of 3d model.
 ### ![image](https://github.com/Q-Division-2019-2020-Even/Team-18/blob/master/9bdce99d-666a-4bbc-9f4c-14b76e6247ce.jpg)
-
-## 2.Flow chart.
-## 3.Circuit diagram.
-## 4.Bill of materials.
+### ![image 2](https://github.com/Q-Division-2019-2020-Even/Team-18/blob/master/a685ea7b-5784-4719-b542-e15a2bfd7a9a.jpg)
 
 
 # 2.Flow chart
