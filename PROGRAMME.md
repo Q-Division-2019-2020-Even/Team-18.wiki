@@ -17,7 +17,7 @@
 ### Serial.begin(9600);
 }
 
-###void loop()
+### void loop()
  {
 
 ### int ldrStatus = analogRead(ldrPin);
